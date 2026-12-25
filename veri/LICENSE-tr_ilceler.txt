@@ -1,0 +1,16 @@
+İl ve ilçe sınırları (tr_ilceler.json)
+
+© OpenStreetMap katkıda bulunanlar
+https://www.openstreetmap.org/copyright
+
+Kaynak: geoBoundaries (gbOpen), TUR ADM1 ve ADM2
+https://www.geoboundaries.org
+
+Bu veri Open Data Commons Open Database License (ODbL) 1.0 ile paylaşılır:
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Türetilen dosya (tr_ilceler.json) herkese açık olarak şu adreste durur:
+https://github.com/otdsoftware/zikirmatik-gizlilik/tree/main/veri
+
+Yapılan değişiklikler: sınırlar yaklaşık 200 m payla sadeleştirildi, adlar
+düzenlendi, il merkezlerinin koordinatı ve manyetik sapma eklendi.
