@@ -13,4 +13,7 @@ Türetilen dosya (tr_ilce_noktalari.json) herkese açık olarak şu adreste duru
 https://github.com/otdsoftware/zikirmatik-gizlilik/tree/main/veri
 
 Yapılan değişiklikler: her ilçe için, camilerin en sık olduğu yerin tek bir
-koordinatı alındı.
+koordinatı alındı. Hesaplanan namaz vakti Diyanet İşleri Başkanlığı'nın
+yayımladığı saatlerden sapan ilçelerde bu koordinat, o saatlere uyacak biçimde
+kaydırıldı. Diyanet'in ayrı vakit vermediği ilçeler "ilVakti" listesindedir;
+onlarda il merkezinin vakti kullanılır.
